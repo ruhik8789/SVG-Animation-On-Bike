@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom, rgb(117, 37, 37), rgb(100, 75, 75));
+}
+.wheel {
+    animation: move 3s linear infinite;
+    transform-origin: center;
+    transform-box: fill-box;
+}
+@keyframes move {
+    from {
+        transform: rotateZ(0deg);
+    }
+    to {
+        transform: rotateZ(360deg);
+    }
+}
